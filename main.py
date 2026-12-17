@@ -1,3 +1,5 @@
+"""Write the pillow's alibi one-liner to /output/entry.txt."""
+
 import os
 
 TEXT = "In my defense, I'm a bag of dead birds — who outsources punctuality to poultry and expects to be on time?"
